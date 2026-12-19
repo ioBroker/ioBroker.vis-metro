@@ -67,19 +67,28 @@
       "it": "Widget stile metro per vis",
       "es": "Widgets de estilo Metro para vis",
       "pl": "Widgety w stylu Metro dla vis",
+      "uk": "Віджети в стилі Metro для vis",
       "zh-cn": "用于 vis 的 Metro 风格小部件"
     },
     "desc": {
       "en": "metro Widgets for ioBroker.vis",
       "de": "metro Widgets für ioBroker.vis",
-      "ru": "metro Widgets для ioBroker.vis"
+      "ru": "metro Widgets для ioBroker.vis",
+      "pt": "Widgets metro para ioBroker.vis",
+      "nl": "metro Widgets voor ioBroker.vis",
+      "fr": "Widgets metro pour ioBroker.vis",
+      "it": "Widget metro per ioBroker.vis",
+      "es": "Widgets metro para ioBroker.vis",
+      "pl": "Widżety metro dla ioBroker.vis",
+      "uk": "Віджети metro для ioBroker.vis",
+      "zh-cn": "用于 ioBroker.vis 的 metro 小部件"
     },
     "platform": "Javascript/Node.js",
     "loglevel": "info",
     "tier": 3,
     "icon": "metro.svg",
     "enabled": true,
-    "mode": "once",
+    "mode": "none",
     "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-metro/master/admin/metro.svg",
     "keywords": [
       "metro",
@@ -92,16 +101,13 @@
     "authors": [
       "hobbyquaker <hq@ccu.io>"
     ],
-    "localLink": "%web_protocol%://%ip%:%web_port%/vis/edit.html",
+    "localLinks": {
+      "_default": "%web_protocol%://%ip%:%web_port%/vis/edit.html"
+    },
     "licenseInformation": {
       "type": "free",
       "license": "MIT"
     },
-    "dependencies": [
-      {
-        "vis": ">=0.11.1"
-      }
-    ],
     "onlyWWW": true,
     "singleton": true,
     "type": "visualization-widgets",
