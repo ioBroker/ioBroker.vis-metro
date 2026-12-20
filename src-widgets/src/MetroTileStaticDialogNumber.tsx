@@ -18,11 +18,6 @@ export default class MetroTileStaticDialogNumber extends DialogTileWidget<Record
         return widgetInfo(TPL, { width: 136, height: 136 }, { drop: ['hide_on_0'] });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileStaticDialogNumber.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         const html = this.attr('html');

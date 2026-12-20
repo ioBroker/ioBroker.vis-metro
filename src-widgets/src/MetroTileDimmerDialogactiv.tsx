@@ -19,11 +19,6 @@ export default class MetroTileDimmerDialogactiv extends LevelWidget<Record<strin
         return widgetInfo(TPL, { width: 136, height: 136 }, { drop: ['brand_bg_class', 'autoclose'] });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileDimmerDialogactiv.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         const value = this.val(this.attr('oid'));

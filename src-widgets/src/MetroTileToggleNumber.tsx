@@ -25,11 +25,6 @@ export default class MetroTileToggleNumber extends ToggleWidget<Record<string, a
         );
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileToggleNumber.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         const value = this.val(this.attr('oid'));

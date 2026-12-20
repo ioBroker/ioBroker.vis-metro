@@ -11,6 +11,10 @@ import en from '../src/i18n/en.json';
 class VisRxWidgetStub extends React.Component<any, any> {
     constructor(props: any) {
         super(props);
+        // vis-2 reads the widget information of the instance in the constructor of VisRxWidget, so do it here too
+        if (!Array.isArray((this as any).getWidgetInfo()?.visAttrs)) {
+            throw new Error(`${this.constructor.name}: getWidgetInfo() returns no visAttrs`);
+        }
         this.state = {
             rxData: props.rxData || {},
             rxStyle: props.rxStyle || {},

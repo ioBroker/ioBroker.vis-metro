@@ -15,11 +15,6 @@ export default class MetroTileDialog extends DialogTileWidget<Record<string, any
         return widgetInfo(TPL, { width: 136, height: 136 });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileDialog.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         const view = this.attr('contains_view');

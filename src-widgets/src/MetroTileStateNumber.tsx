@@ -22,11 +22,6 @@ export default class MetroTileStateNumber extends TileWidget<Record<string, any>
         return widgetInfo(TPL, { width: 136, height: 136 }, { drop: ['badge_bg_class', 'hide_on_0'] });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileStateNumber.getWidgetInfo();
-    }
-
     onClick = (): void => {
         this.write(this.attr('state_oid'), stateClickValue(this.attr('value')));
     };

@@ -16,11 +16,6 @@ export default class MetroTileFrameDialogNumber extends DialogTileWidget<Record<
         return widgetInfo(TPL, { width: 136, height: 136 });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileFrameDialogNumber.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         const url = this.attr('dialog_url');

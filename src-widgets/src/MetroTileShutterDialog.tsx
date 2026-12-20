@@ -18,11 +18,6 @@ export default class MetroTileShutterDialog extends LevelWidget<Record<string, a
         return widgetInfo(TPL, { width: 136, height: 136 });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileShutterDialog.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         const fraction = levelFraction(this.val(this.attr('oid')), this.attr('min'), this.attr('max'));

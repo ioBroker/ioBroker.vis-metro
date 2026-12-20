@@ -1,4 +1,4 @@
-import type { VisRxWidgetState } from '@iobroker/types-vis-2';
+import type { RxWidgetInfo, VisRxWidgetState } from '@iobroker/types-vis-2';
 import type VisRxWidget from '@iobroker/types-vis-2/visRxWidget';
 
 /**
@@ -17,6 +17,17 @@ export default class Generic<
 > extends (window.visRxWidget as typeof VisRxWidget)<RxData, State> {
     static getI18nPrefix(): string {
         return 'vis_metro_';
+    }
+
+    /**
+     * The widget information for the instance, as vis-2 reads it in the constructor of `VisRxWidget`.
+     *
+     * Every widget declares its information once, in its static `getWidgetInfo()`, which the palette of vis-2
+     * reads before any instance exists. `this.constructor` is the class of the widget even while the
+     * constructor of a base class runs, so this one method answers for all widgets.
+     */
+    getWidgetInfo(): RxWidgetInfo {
+        return (this.constructor as unknown as { getWidgetInfo(): RxWidgetInfo }).getWidgetInfo();
     }
 
     /**

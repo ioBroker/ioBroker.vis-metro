@@ -18,11 +18,6 @@ export default class MetroSliderVertical extends TileWidget<Record<string, any>>
         return widgetInfo(TPL, { width: 16, height: 360 }, { drop: ['sliderColor', 'oid-working'] });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroSliderVertical.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         return this.renderFrame(

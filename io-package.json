@@ -88,6 +88,7 @@
     "tier": 3,
     "icon": "metro.svg",
     "enabled": true,
+    "nogit": true,
     "mode": "none",
     "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.vis-metro/master/admin/metro.svg",
     "keywords": [

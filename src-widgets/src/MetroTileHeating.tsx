@@ -38,11 +38,6 @@ export default class MetroTileHeating extends LevelWidget<Record<string, any>> {
         return widgetInfo(TPL, { width: 287, height: 136 }, { onChange: { onHeatingOid } });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileHeating.getWidgetInfo();
-    }
-
     renderRow(oid: string, label: string, fallback: string, type: '°' | '%'): React.JSX.Element | null {
         if (!this.attr(oid)) {
             return null;

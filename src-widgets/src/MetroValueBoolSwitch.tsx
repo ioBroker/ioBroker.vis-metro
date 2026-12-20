@@ -14,11 +14,6 @@ export default class MetroValueBoolSwitch extends TileWidget<Record<string, any>
         return widgetInfo(TPL, { width: 60, height: 40 });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroValueBoolSwitch.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         return this.renderFrame(
