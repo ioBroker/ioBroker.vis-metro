@@ -1,4 +1,7 @@
 # Older changes
+## 1.1.0 (2016-11-12)
+* (bluefox) Support of new concept by vis
+
 ## 1.0.4 (2016-10-11)
 * (bluefox) fix Metro Widget Heating
 

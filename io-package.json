@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-metro",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "news": {
+      "1.3.1": {
+        "en": "Removed the dependency on vis, the adapter works with vis or vis-2 (#86)\nFixed the adapter metadata reported by the repository checker: mode, localLinks, translations, license and release-script versions (#86)\nThe adapter can no longer be installed from GitHub, because the vis-2 widgets have to be built first. Install it from npm",
+        "de": "Die Abhängigkeit von vis wurde entfernt, der Adapter funktioniert mit vis oder vis-2 (#86)\nDie vom Repository-Checker gemeldeten Metadaten des Adapters wurden korrigiert: mode, localLinks, Übersetzungen, Lizenz und die Versionen von release-script (#86)\nDer Adapter lässt sich nicht mehr von GitHub installieren, weil die vis-2-Widgets erst gebaut werden müssen. Installieren Sie ihn von npm",
+        "ru": "Убрана зависимость от vis, адаптер работает с vis или vis-2 (#86)\nИсправлены метаданные адаптера, о которых сообщала проверка репозитория: mode, localLinks, переводы, лицензия и версии release-script (#86)\nАдаптер больше нельзя установить с GitHub, потому что сначала нужно собрать виджеты vis-2. Установите его из npm",
+        "pt": "Removida a dependência do vis, o adaptador funciona com vis ou vis-2 (#86)\nCorrigidos os metadados do adaptador apontados pelo verificador de repositório: mode, localLinks, traduções, licença e versões do release-script (#86)\nO adaptador não pode mais ser instalado a partir do GitHub, porque os widgets vis-2 precisam ser compilados primeiro. Instale-o a partir do npm",
+        "nl": "De afhankelijkheid van vis is verwijderd, de adapter werkt met vis of vis-2 (#86)\nDe metagegevens van de adapter die de repository-checker meldde zijn gecorrigeerd: mode, localLinks, vertalingen, licentie en de versies van release-script (#86)\nDe adapter kan niet langer vanaf GitHub worden geïnstalleerd, omdat de vis-2-widgets eerst moeten worden gebouwd. Installeer hem vanaf npm",
+        "fr": "Suppression de la dépendance à vis, l'adaptateur fonctionne avec vis ou vis-2 (#86)\nCorrection des métadonnées de l'adaptateur signalées par le vérificateur de dépôt : mode, localLinks, traductions, licence et versions de release-script (#86)\nL'adaptateur ne peut plus être installé depuis GitHub, car les widgets vis-2 doivent d'abord être compilés. Installez-le depuis npm",
+        "it": "Rimossa la dipendenza da vis, l'adattatore funziona con vis o vis-2 (#86)\nCorretti i metadati dell'adattatore segnalati dal repository checker: mode, localLinks, traduzioni, licenza e versioni di release-script (#86)\nL'adattatore non può più essere installato da GitHub, perché i widget vis-2 devono prima essere compilati. Installalo da npm",
+        "es": "Se eliminó la dependencia de vis, el adaptador funciona con vis o vis-2 (#86)\nSe corrigieron los metadatos del adaptador señalados por el comprobador de repositorios: mode, localLinks, traducciones, licencia y versiones de release-script (#86)\nEl adaptador ya no se puede instalar desde GitHub, porque primero hay que compilar los widgets de vis-2. Instálelo desde npm",
+        "pl": "Usunięto zależność od vis, adapter działa z vis lub vis-2 (#86)\nPoprawiono metadane adaptera zgłaszane przez narzędzie sprawdzające repozytorium: mode, localLinks, tłumaczenia, licencja i wersje release-script (#86)\nAdaptera nie można już zainstalować z GitHub, ponieważ widżety vis-2 muszą najpierw zostać zbudowane. Zainstaluj go z npm",
+        "uk": "Вилучено залежність від vis, адаптер працює з vis або vis-2 (#86)\nВиправлено метадані адаптера, про які повідомляла перевірка репозиторію: mode, localLinks, переклади, ліцензія та версії release-script (#86)\nАдаптер більше не можна встановити з GitHub, тому що спочатку потрібно зібрати віджети vis-2. Встановіть його з npm",
+        "zh-cn": "移除了对 vis 的依赖，适配器可与 vis 或 vis-2 一起使用 (#86)\n修复了存储库检查器报告的适配器元数据：mode、localLinks、翻译、许可证以及 release-script 的版本 (#86)\n无法再从 GitHub 安装适配器，因为必须先构建 vis-2 小部件。请从 npm 安装"
+      },
       "1.3.0": {
         "en": "* All widgets were ported to vis-2 as React widgets; vis-2 uses them instead of the vis-1 widgets, and\n  projects keep working unchanged\n* The vis-2 palette shows a picture and a short description for every widget\n* Added documentation for every widget with pictures (English and German)\n* Choosing the set temperature of a heating tile fills the other states of the thermostat in vis-2 as well\n* Corrected the German labels of the widget settings and translated the missing ones\n* The adapter no longer requires vis; it shows a message if neither vis nor vis-2 is installed\n* The fonts Open Sans and PT Serif Caption are shipped with the adapter and no longer loaded from Google\n* The adapter icon is an SVG now\n* Updated the GitHub Actions to Node.js 24 and npm trusted publishing",
         "de": "* Alle Widgets wurden als React-Widgets auf Vis-2 portiert; Vis-2 nutzt sie statt Vis-1 und\n  Projekte laufen unverändert\n* Die Vis-2-Palette zeigt ein Bild und eine Kurzbeschreibung für jedes Widget\n* Dokumentation für jedes Widget mit Bildern hinzugefügt (Englisch und Deutsch)\n* Die Wahl der Heizkachel erfüllt auch die anderen Thermostatstufen in Vis-2\n* Die deutschen Labels der Widget-Einstellungen wurden korrigiert und übersetzt\n* Der Adapter benötigt kein VIS mehr. Er meldet sich, wenn VIS oder VIS-2 installiert sind\n* Open Sans und PT Serif Caption sind im Adapter enthalten und werden nicht mehr von Google geladen\n* Adaptersymbol ist jetzt SVG\n* GitHub Actions auf Node.js 24 und npm Trusted Publishing aktualisiert",
@@ -50,11 +63,6 @@
         "en": "fix Metro Widget Heating",
         "de": "Korrigiert Metro Widget Heating",
         "ru": "Исправлен виджет Metro Widget Heating"
-      },
-      "1.0.3": {
-        "en": "fix Metro Widget Tile State / val Badge Number",
-        "de": "Korrigiert Widget Tile State / val Badge Number",
-        "ru": "Исправлен виджет Tile State / val Badge Number"
       }
     },
     "titleLang": {
