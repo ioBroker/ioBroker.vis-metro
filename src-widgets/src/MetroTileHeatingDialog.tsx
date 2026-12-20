@@ -42,11 +42,6 @@ export default class MetroTileHeatingDialog extends LevelWidget<Record<string, a
         return widgetInfo(TPL, { width: 136, height: 136 }, { onChange: { onHeatingOid } });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileHeatingDialog.getWidgetInfo();
-    }
-
     /** One part of the line on the tile, `(label ? label : _(fallback)) + ': ' + format(value, type)` */
     shortText(oid: string, label: string, fallback: string, type: '°' | '%', space: string): string {
         if (!this.attr(oid)) {

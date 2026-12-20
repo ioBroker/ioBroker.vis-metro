@@ -38,11 +38,6 @@ export default class MetroTileNav extends TileWidget<Record<string, any>> {
         );
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileNav.getWidgetInfo();
-    }
-
     /** `vis.binds.basic.navigation` */
     onNavigate = (): void => {
         const view = this.attr('nav_view');

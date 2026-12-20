@@ -18,11 +18,6 @@ export default class MetroTileString extends TileWidget<Record<string, any>> {
         return widgetInfo(TPL, { width: 136, height: 136 });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileString.getWidgetInfo();
-    }
-
     renderWidgetBody(props: RxRenderWidgetProps): React.JSX.Element {
         super.renderWidgetBody(props);
         const f = metroFormat(this.val(this.attr('state_oid')));

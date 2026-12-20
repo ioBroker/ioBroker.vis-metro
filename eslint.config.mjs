@@ -1,4 +1,5 @@
 import config, { reactConfig } from '@iobroker/eslint-config';
+import globals from 'globals';
 
 export default [
     ...config,
@@ -7,14 +8,18 @@ export default [
         languageOptions: {
             parserOptions: {
                 projectService: {
-                    allowDefaultProject: ['*.js', '*.mjs'],
+                    allowDefaultProject: ['*.mjs', 'test/*.js'],
                 },
                 tsconfigRootDir: import.meta.dirname,
             },
         },
     },
     {
-        files: ['**/*.js'],
+        // the mocha tests are CommonJS
+        files: ['test/**/*.js'],
+        languageOptions: {
+            globals: globals.mocha,
+        },
         rules: {
             '@typescript-eslint/no-require-imports': 'off',
         },
@@ -23,7 +28,6 @@ export default [
         // `widgets/` holds the hand-maintained vis-1 widget set plus the generated vis-2 bundle
         ignores: [
             'widgets/**/*',
-            'test/**/*',
             'src-widgets/build/**/*',
             'src-widgets/node_modules/**/*',
             'src-widgets/.__mf__temp/**/*',

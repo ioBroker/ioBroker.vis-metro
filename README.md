@@ -47,6 +47,7 @@ Every widget with its settings and pictures: [English](docs/en/README.md) | [Deu
 ### **WORK IN PROGRESS**
 * (GermanBluefox) Removed the dependency on vis, the adapter works with vis or vis-2 (#86)
 * (GermanBluefox) Fixed the adapter metadata reported by the repository checker: mode, localLinks, translations, license and release-script versions (#86)
+* (GermanBluefox) The adapter can no longer be installed from GitHub, because the vis-2 widgets have to be built first. Install it from npm
 
 ### 1.3.0 (2026-12-02)
 * (bluefox) All widgets were ported to vis-2 as React widgets; vis-2 uses them instead of the vis-1 widgets, and

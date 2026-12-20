@@ -1,0 +1,15 @@
+{
+    // Type checking of the build script (tasks.ts) with "npm run check".
+    // The widget set has its own tsconfig.json in src-widgets/.
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "strict": true,
+        "noEmit": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "types": ["node"]
+    },
+    "include": ["tasks.ts"]
+}

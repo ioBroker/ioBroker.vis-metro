@@ -34,23 +34,31 @@ jobs:
           node-version: '24.x'
           # the lint of src-widgets needs its types
           install-command: 'npm ci && cd src-widgets && npm ci'
+          # npm run check: types of tasks.ts and of the widget set
+          type-checking: true
           lint: true
 
-  # Builds the vis-2 widget set and runs the package tests
+  # Builds the vis-2 widget set and tests it on all supported Node.js versions
   adapter-tests:
     if: contains(github.event.head_commit.message, '[skip ci]') == false
 
     needs: [check-and-lint]
 
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        # Node.js runs only the build here, the widgets themselves run in the browser
+        node-version: [22.x, 24.x, 26.x]
+        os: [ubuntu-latest]
 
+    # builds the widget set, then runs test:unit (check-widgets, palette:verify) and test:integration (test/widgets.js)
     steps:
       - uses: ioBroker/testing-action-adapter@v1
         with:
           build: true
           install-command: 'npm ci && cd src-widgets && npm ci'
-          os: 'ubuntu-latest'
-          node-version: '24.x'
+          os: ${{ matrix.os }}
+          node-version: ${{ matrix.node-version }}
 
   # Deploys the final package to NPM
   deploy:

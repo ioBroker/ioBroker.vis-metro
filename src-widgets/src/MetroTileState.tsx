@@ -19,11 +19,6 @@ export default class MetroTileState extends TileWidget<Record<string, any>> {
         return widgetInfo(TPL, { width: 136, height: 136 });
     }
 
-    // eslint-disable-next-line class-methods-use-this
-    getWidgetInfo(): RxWidgetInfo {
-        return MetroTileState.getWidgetInfo();
-    }
-
     onClick = (): void => {
         this.write(this.attr('state_oid'), stateClickValue(this.attr('value')));
     };
